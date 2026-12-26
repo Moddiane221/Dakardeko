@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Réservez votre stand à DAKARDEKO 2027 : formats de 15 m² à plus de 50 m², tarifs et conditions. Du 24 avril au 10 mai 2027 au CICES de Dakar.">
+<title>Stands et tarifs | DAKARDEKO 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17130f; --paper:#fbf7f0; --cream:#f3eadb; --gold:#c99a45; --gold-soft:#e7c88e;
+  --green:#174b3a; --muted:#6e665d; --line:#e2d6c2; --card:#ffffff;
+  --on-dark:#f6efe4; --on-dark-muted:#cfc6bb;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ink:#f3ece1; --paper:#15110d; --cream:#1f1a14; --gold:#d6a852; --gold-soft:#e7c88e;
+    --green:#5fae8e; --muted:#b3a999; --line:#3a3128; --card:#1b1712;
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#f3ece1; --paper:#15110d; --cream:#1f1a14; --gold:#d6a852; --gold-soft:#e7c88e;
+  --green:#5fae8e; --muted:#b3a999; --line:#3a3128; --card:#1b1712;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Manrope",Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6}
+img{max-width:100%}
+.wrap{width:min(1040px,90%);margin:0 auto}
+h1,h2,h3{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.08}
+h2{font-size:clamp(30px,4.6vw,46px);margin-bottom:18px;max-width:18ch}
+h3{font-size:22px;margin-bottom:8px}
+p{max-width:65ch}
+.lead{font-size:19px;color:var(--muted)}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.label{color:var(--gold);font-weight:800;font-size:15px;margin-bottom:10px}
+
+/* Cover */
+.cover{background:#17130f;color:var(--on-dark);padding:0;border:0;position:relative;overflow:hidden}
+.band{height:18px;background:
+  repeating-linear-gradient(90deg,#c99a45 0 22px,#17130f 22px 30px,#174b3a 30px 52px,#17130f 52px 60px,#e7c88e 60px 70px,#17130f 70px 78px)}
+.cover-inner{padding:90px 0 80px}
+.org{font-size:15px;color:var(--on-dark-muted);margin-bottom:60px}
+.cover h1{font-size:clamp(56px,13vw,150px);font-weight:800;letter-spacing:-.03em;line-height:.88}
+.cover h1 .k{color:#c99a45}
+.cover h1 .yr{display:block;font-weight:400;font-size:.42em;letter-spacing:0;color:#e7c88e;margin-top:14px}
+.doc-title{line-height:1.2;font-family:"Fraunces",Georgia,serif;font-size:clamp(24px,3.4vw,34px);margin:44px 0 10px;max-width:22ch}
+.cover .sub{color:var(--on-dark-muted);font-size:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid #3d352c}
+.facts div{padding:20px 20px 0 0}
+.facts strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:26px;color:#fff;font-weight:600}
+.facts span{color:var(--on-dark-muted);font-size:15px}
+
+/* Layout helpers */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.list{list-style:none;margin-top:12px}
+.list li{padding:14px 0;border-bottom:1px solid var(--line)}
+.list li strong{display:block}
+.list li span{color:var(--muted);font-size:16px}
+
+.universes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;border:1px solid var(--line);background:var(--card)}
+.universes div{padding:26px 22px;border-right:1px solid var(--line)}
+.universes div:last-child{border-right:0}
+.universes p{font-size:15px;color:var(--muted)}
+
+.audience{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.audience span{border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:40px;font-size:15px;font-weight:700}
+
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 40px;margin-top:40px}
+.benefits div{border-top:3px solid var(--gold);padding-top:16px}
+.benefits p{font-size:16px;color:var(--muted)}
+
+.channels{background:var(--cream)}
+.chan-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin-top:28px}
+
+/* Offers */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;align-items:stretch}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:32px 28px;display:flex;flex-direction:column}
+.tier .name{font-family:"Fraunces",Georgia,serif;font-size:28px;font-weight:600}
+.tier .price{font-size:28px;font-weight:800;color:var(--green);margin:18px 0 2px;line-height:1.15}
+.tier .from{font-size:14px;color:var(--muted);font-weight:700}
+.tier .ht{font-size:14px;color:var(--muted)}
+.tier ul{list-style:none;margin-top:22px;border-top:1px solid var(--line)}
+.tier li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.tier.major{background:#17130f;color:var(--on-dark);border-color:#17130f}
+.tier.major .price{color:#e7c88e}
+.tier.major .ht,.tier.major .from{color:var(--on-dark-muted)}
+.tier.major li{border-color:#3d352c}
+.tier.major ul{border-color:#3d352c}
+.tier-desc{font-size:15px;color:var(--muted);margin-top:6px}
+.tier.major .tier-desc{color:var(--on-dark-muted)}
+.tier .tag{align-self:flex-start;background:#c99a45;color:#17130f;font-size:13px;font-weight:800;padding:4px 12px;border-radius:30px;margin-bottom:14px}
+
+.table-scroll{overflow-x:auto;margin-top:48px;border:1px solid var(--line);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:15px}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{font-family:"Fraunces",Georgia,serif;font-size:17px;font-weight:600;background:var(--cream)}
+td.c,th.c{text-align:center;width:17%}
+.yes{color:var(--green);font-weight:800}
+.no{color:var(--line)}
+tbody tr:last-child td{border-bottom:0}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+
+.custom{background:var(--cream)}
+
+/* Conditions */
+.cond{list-style:none;margin-top:24px}
+.cond li{display:grid;grid-template-columns:230px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.cond li strong{font-weight:800}
+
+/* Contact */
+.contact{background:#174b3a;color:#f2f7f4;border:0}
+.contact h2{color:#fff}
+.contact .lead{color:#cfe0d8}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;margin-top:36px}
+.contact a{color:#fff;font-weight:800;border-bottom:2px solid #e7c88e}
+.contact a:focus-visible{outline:3px solid #e7c88e;outline-offset:3px}
+.big{font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,2.8vw,28px);line-height:1.5}
+.legal{font-size:15px;color:#cfe0d8}
+.legal strong{color:#fff}
+footer{padding:28px 0;font-size:14px;color:var(--muted)}
+
+@media (max-width:860px){
+  .two,.contact-grid{grid-template-columns:1fr;gap:28px}
+  .universes{grid-template-columns:1fr 1fr}
+  .universes div:nth-child(2){border-right:0}
+  .universes div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .benefits,.tiers{grid-template-columns:1fr}
+  .chan-grid{grid-template-columns:1fr}
+  .cond li{grid-template-columns:1fr;gap:4px}
+}
+@media (max-width:540px){
+  body{font-size:16px}
+  section{padding:60px 0}
+  .facts{grid-template-columns:1fr}
+  .universes{grid-template-columns:1fr}
+  .universes div{border-right:0;border-bottom:1px solid var(--line)}
+  .universes div:last-child{border-bottom:0}
+}
+
+/* Print / PDF : une section forte par page */
+@media print{
+  @page{size:A4;margin:14mm}
+  :root{--paper:#fff;--card:#fff;--ink:#17130f;--muted:#5c554d;--line:#ddd0bb;--cream:#f5eee2;--green:#174b3a;--gold:#c99a45}
+  body{font-size:12pt}
+  .cover{min-height:100vh;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .contact,.tier.major,.band,thead th,.channels,.custom{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #conditions{break-before:page}
+  .tier,.cond li,tr{break-inside:avoid}
+}
+
+.tiers.four{grid-template-columns:repeat(4,1fr);gap:16px}
+.tiers.four .tier{padding:28px 22px}
+.tier .size{font-family:"Fraunces",Georgia,serif;font-size:40px;font-weight:800;color:var(--gold);line-height:1;margin-top:6px}
+.tier.major .size{color:#e7c88e}
+.tiers.four .price{font-size:24px}
+@media (max-width:1000px){.tiers.four{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tiers.four{grid-template-columns:1fr}}
+@media print{#stands{break-before:page}}
+
+.site-nav{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.site-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.site-logo{font-family:Arial,Helvetica,sans-serif;font-size:22px;font-weight:900;letter-spacing:2px;color:var(--ink);text-decoration:none}
+.site-logo span{color:var(--gold)}
+.site-links{display:flex;gap:22px;align-items:center}
+.site-links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
+.site-links a[aria-current]{color:var(--gold)}
+.site-btn{background:#c99a45;color:#fff!important;padding:10px 18px;border-radius:5px;font-weight:800}
+.site-links a:focus-visible,.site-logo:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (max-width:760px){.site-links a:not(.site-btn){display:none}}
+@media print{.site-nav{display:none}}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="site-logo" href="index.html">DAKAR<span>DEKO</span></a>
+    <div class="site-links">
+      <a href="index.html">Accueil</a>
+      <a href="index.html#salon">Le Salon</a>
+      <a href="index.html#programme">Programme</a>
+      <a href="stands.html" aria-current="page">Stands</a>
+      <a href="index.html#sponsors">Sponsors</a>
+      <a class="site-btn" href="#contact">Réserver un stand</a>
+    </div>
+  </div>
+</nav>
+<header class="cover">
+  <div class="band" aria-hidden="true"></div>
+  <div class="wrap cover-inner">
+    <p class="org">JANNEH ECLAKTIK présente</p>
+    <h1>DAKAR<span class="k">DEKO</span><span class="yr">2027</span></h1>
+    <p class="doc-title">Offre commerciale exposants</p>
+    <p class="sub">Réservez votre stand au Salon International de la Décoration, du Design et de l'Ameublement de Dakar</p>
+    <div class="facts">
+      <div><strong>24 avril – 10 mai 2027</strong><span>Dates du salon</span></div>
+      <div><strong>CICES, Dakar</strong><span>Centre International du Commerce Extérieur du Sénégal</span></div>
+      <div><strong>5 univers</strong><span>Design &amp; Création, Habitat, Maison, Artisanat, Jardin</span></div>
+    </div>
+  </div>
+  <div class="band" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<section id="exposer">
+  <div class="wrap two">
+    <div>
+      <p class="label">Pourquoi exposer</p>
+      <h2>17 jours pour vendre, rencontrer et vous faire connaître.</h2>
+    </div>
+    <div>
+      <p class="lead">DAKARDEKO réunit le grand public qui équipe sa maison et les professionnels qui prescrivent et achètent : architectes, décorateurs, promoteurs, hôteliers et distributeurs.</p>
+      <ul class="list">
+        <li><strong>Vendre et prendre des commandes</strong><span>Sur votre stand, pendant les 17 jours du salon.</span></li>
+        <li><strong>Rencontrer des acheteurs professionnels</strong><span>Lors des Business Days, du 26 au 29 avril 2027.</span></li>
+        <li><strong>Présenter vos nouvelles collections</strong><span>Dans une mise en scène soignée, accompagnée par des étalagistes et des décorateurs.</span></li>
+        <li><strong>Tester le marché et observer les tendances</strong><span>Recueillez les réactions des visiteurs et suivez la concurrence.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="stands">
+  <div class="wrap">
+    <p class="label">Les stands</p>
+    <h2>104 stands, quatre formats.</h2>
+    <div class="tiers four">
+      <article class="tier">
+        <div class="name">Atelier</div>
+        <div class="size">15 m²</div>
+        <p class="tier-desc">Pour les créateurs, artisans et jeunes marques.</p>
+        <div class="price">877 500 F</div>
+        <div class="ht">HTVA, soit 1 035 450 F TTC</div>
+        <ul>
+          <li>Cloisons, moquette et enseigne à votre nom</li>
+          <li>Éclairage et 1 prise électrique</li>
+          <li>1 table et 2 chaises</li>
+          <li>2 badges exposants</li>
+          <li>Mention dans le catalogue officiel</li>
+          <li>10 invitations</li>
+        </ul>
+      </article>
+      <article class="tier">
+        <div class="name">Galerie</div>
+        <div class="size">25 m²</div>
+        <p class="tier-desc">Pour présenter une collection complète.</p>
+        <div class="price">1 462 500 F</div>
+        <div class="ht">HTVA, soit 1 725 750 F TTC</div>
+        <ul>
+          <li>Tout l'équipement de l'Atelier</li>
+          <li>2 prises électriques</li>
+          <li>1 table, 4 chaises et 1 comptoir d'accueil</li>
+          <li>3 badges exposants</li>
+          <li>Mention et logo dans le catalogue officiel</li>
+          <li>20 invitations</li>
+        </ul>
+      </article>
+      <article class="tier">
+        <div class="name">Showroom</div>
+        <div class="size">50 m²</div>
+        <p class="tier-desc">Pour les fabricants, distributeurs et agences.</p>
+        <div class="price">2 925 000 F</div>
+        <div class="ht">HTVA, soit 3 451 500 F TTC</div>
+        <ul>
+          <li>Tout l'équipement de la Galerie</li>
+          <li>Emplacement en angle ou en allée principale, selon disponibilité</li>
+          <li>Espace de réserve fermé</li>
+          <li>5 badges exposants</li>
+          <li>1 publication sur les réseaux sociaux du salon</li>
+          <li>Accès aux rendez-vous des Business Days</li>
+          <li>40 invitations</li>
+        </ul>
+      </article>
+      <article class="tier major">
+        <span class="tag">Sur mesure</span>
+        <div class="name">Pavillon</div>
+        <div class="size">Plus de 50 m²</div>
+        <p class="tier-desc">Pour les grandes enseignes, pays et collectifs.</p>
+        <div class="price">58 500 F / m²</div>
+        <div class="ht">HTVA, soit 69 030 F TTC le m²</div>
+        <ul>
+          <li>Tout l'équipement du Showroom</li>
+          <li>Surface et implantation définies avec vous</li>
+          <li>Possibilité d'un stand en îlot, ouvert sur 4 côtés</li>
+          <li>Badges et invitations selon la surface</li>
+          <li>Exemple : 80 m² = 4 680 000 F HTVA</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="table-scroll" role="region" aria-label="Récapitulatif des tarifs" tabindex="0">
+      <table>
+        <thead>
+          <tr><th>Format</th><th class="c">Surface</th><th class="c">Prix HTVA</th><th class="c">TVA 18 %</th><th class="c">Prix TTC</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Atelier</td><td class="c">15 m²</td><td class="c"><strong>877 500 F</strong></td><td class="c">157 950 F</td><td class="c">1 035 450 F</td></tr>
+          <tr><td>Galerie</td><td class="c">25 m²</td><td class="c"><strong>1 462 500 F</strong></td><td class="c">263 250 F</td><td class="c">1 725 750 F</td></tr>
+          <tr><td>Showroom</td><td class="c">50 m²</td><td class="c"><strong>2 925 000 F</strong></td><td class="c">526 500 F</td><td class="c">3 451 500 F</td></tr>
+          <tr><td>Pavillon</td><td class="c">Plus de 50 m²</td><td class="c"><strong>58 500 F / m²</strong></td><td class="c">10 530 F / m²</td><td class="c">69 030 F / m²</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Tarifs en francs CFA. Prix pour les 17 jours du salon, montage et démontage compris.</p>
+  </div>
+</section>
+
+<section class="custom" id="options">
+  <div class="wrap two">
+    <div>
+      <p class="label">Options</p>
+      <h2>Complétez votre stand selon vos besoins.</h2>
+    </div>
+    <div>
+      <p class="lead">Ces prestations sont proposées sur devis, à la demande de l'exposant.</p>
+      <ul class="list">
+        <li><strong>Électricité supplémentaire</strong><span>Prises ou puissance renforcée pour vos luminaires et équipements.</span></li>
+        <li><strong>Mobilier et présentoirs</strong><span>Tables, chaises, vitrines, étagères et podiums supplémentaires.</span></li>
+        <li><strong>Décoration et aménagement</strong><span>Accompagnement par nos étalagistes et décorateurs.</span></li>
+        <li><strong>Visibilité renforcée</strong><span>Publicité dans le catalogue, publications sur les réseaux sociaux, animation sur scène.</span></li>
+        <li><strong>Personnel d'accueil</strong><span>Hôtesses pour votre stand pendant tout ou partie du salon.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="conditions">
+  <div class="wrap">
+    <p class="label">Conditions de réservation</p>
+    <h2>Comment réserver votre stand.</h2>
+    <ul class="cond">
+      <li><strong>Demande de participation</strong><span>Envoyez votre demande avec la présentation de vos produits. Les exposants sont sélectionnés selon la qualité, l'originalité et la cohérence de leur offre avec le salon.</span></li>
+      <li><strong>Paiement</strong><span>50 % à la réservation, 50 % avant l'ouverture du salon.</span></li>
+      <li><strong>Date limite de réservation</strong><span>31 mars 2027, dans la limite des surfaces disponibles.</span></li>
+      <li><strong>Attribution des emplacements</strong><span>Par univers, puis par ordre de réservation et de paiement de l'acompte.</span></li>
+      <li><strong>Montage et démontage</strong><span>Dates et horaires communiqués avec la confirmation de votre stand.</span></li>
+      <li><strong>Gestion et contrôle</strong><span>Gestion financière par JANNEH ECLAKTIK, comptes vérifiés par un cabinet comptable indépendant.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Réservez votre stand à DAKARDEKO 2027.</h2>
+    <p class="lead">Indiquez le format souhaité, votre univers et votre activité. Nous vous répondons avec une proposition d'emplacement.</p>
+    <div class="contact-grid">
+      <div class="big">
+        <p><a href="mailto:janneh.eclaktik@gmail.com?subject=R%C3%A9servation%20stand%20DAKARDEKO%202027">janneh.eclaktik@gmail.com</a></p>
+        <p><a href="tel:+221774075593">+221 77 407 55 93</a></p>
+      </div>
+      <div class="legal">
+        <p><strong>JANNEH ECLAKTIK</strong></p>
+        <p>Mermoz, Dakar, Sénégal</p>
+        <p>NINEA : 004175396 2V1</p>
+        <p>RCCM : SN DKR 2010 A 2985</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">DAKARDEKO 2027, du 24 avril au 10 mai 2027 au CICES de Dakar. Document non contractuel.</div>
+</footer>
+
+</body>
+</html>

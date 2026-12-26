@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DAKARDEKO 2027 — Salon International de la Décoration, du Design et de l'Ameublement de Dakar. Du 24 avril au 10 mai 2027 au CICES de Dakar.">
+<title>DAKARDEKO 2027 | Salon International de la Décoration</title>
+<style>
+:root{
+  --dark:#17130f; --gold:#c99a45; --cream:#f7f1e7; --sand:#e7d5b8;
+  --green:#174b3a; --white:#fff; --muted:#6e665d; --shadow:0 18px 50px rgba(23,19,15,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #eee}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:26px;font-weight:900;letter-spacing:2px}.logo span{color:var(--gold)}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:14px;font-weight:700}
+.btn{display:inline-block;padding:13px 22px;border-radius:5px;background:var(--gold);color:#fff;font-weight:800;border:0;cursor:pointer}
+.btn.dark{background:var(--dark)}
+.hero{min-height:760px;padding:150px 0 90px;background:
+linear-gradient(90deg,rgba(23,19,15,.88),rgba(23,19,15,.52),rgba(23,19,15,.22)),
+url('https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:#fff}
+.hero-content{max-width:760px}
+.kicker{color:#e7c88e;font-weight:800;text-transform:uppercase;letter-spacing:3px;font-size:14px;margin-bottom:18px}
+h1{font-size:clamp(48px,8vw,92px);line-height:.95;letter-spacing:-4px;margin-bottom:25px}
+.hero h1 span{color:#e7c88e}
+.hero p{font-size:20px;max-width:680px;color:#f4eee5;margin-bottom:30px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:35px}
+.pill{border:1px solid rgba(255,255,255,.35);padding:9px 14px;border-radius:30px;background:rgba(255,255,255,.08)}
+section{padding:90px 0}
+.section-head{max-width:720px;margin-bottom:45px}
+.eyebrow{color:var(--gold);font-size:13px;text-transform:uppercase;font-weight:900;letter-spacing:2px}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:10px 0 15px}
+.lead{font-size:18px;color:var(--muted)}
+.about{background:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;padding:28px;border-radius:10px;box-shadow:var(--shadow);border:1px solid #eee}
+.card h3{margin:12px 0 8px;font-size:21px}
+.icon{font-size:30px}
+.universes .card{min-height:230px}
+.dark-section{background:var(--dark);color:#fff}
+.dark-section .lead{color:#cfc6bb}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#4b433b;margin-top:40px}
+.stat{background:var(--dark);padding:30px;text-align:center}
+.stat strong{display:block;font-size:38px;color:#e7c88e}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.day{border-left:4px solid var(--gold);padding:20px 24px;background:var(--cream);border-radius:0 8px 8px 0}
+.day strong{color:var(--gold)}
+.sponsor{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.price{font-size:31px;font-weight:900;color:var(--green);margin:15px 0}
+.sponsor .card ul{padding-left:18px;margin:18px 0}
+.cta{background:linear-gradient(120deg,var(--green),#0d2f25);color:#fff;text-align:center}
+.cta p{max-width:700px;margin:0 auto 25px;color:#d9e4df}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px;max-width:800px;margin:25px auto 0;text-align:left}
+input,select,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:5px;font:inherit}
+textarea{min-height:120px;grid-column:1/-1}
+form .full{grid-column:1/-1}
+footer{background:#0d0b09;color:#cfc6bb;padding:45px 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+footer h3{color:#fff;margin-bottom:12px}
+.small{font-size:13px;color:#9e968c}
+.mobile{display:none}
+.stand-cta{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--dark);color:#fff;padding:28px 32px;border-radius:10px}
+.stand-cta h3{font-size:22px;margin-bottom:4px;color:#e7c88e}
+.stand-cta p{color:#cfc6bb}
+@media(max-width:850px){
+ nav{display:none}.mobile{display:block}
+ .grid,.stats,.timeline,.sponsor{grid-template-columns:1fr 1fr}
+ .hero{min-height:700px}
+}
+@media(max-width:560px){
+ .grid,.stats,.timeline,.sponsor,form,.footer-grid{grid-template-columns:1fr}
+ h1{letter-spacing:-2px}
+ section{padding:65px 0}
+}
+.universes .grid{grid-template-columns:repeat(5,1fr);gap:16px}
+@media(max-width:1000px){.universes .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.universes .grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#accueil">DAKAR<span>DEKO</span></a>
+    <nav>
+      <a href="#salon">Le Salon</a>
+      <a href="#univers">Univers</a>
+      <a href="#programme">Programme</a>
+      <a href="#exposants">Exposants</a>
+      <a href="stands.html">Stands</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#contact" class="btn">Participer</a>
+    </nav>
+    <a class="btn mobile" href="#contact">Participer</a>
+  </div>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="container hero-content">
+    <div class="kicker">Salon International de la Décoration, du Design & de l'Ameublement</div>
+    <h1>DAKAR<span>DEKO</span> 2027</h1>
+    <p>La grande rencontre du design, de la décoration, de l'habitat et de la créativité africaine à Dakar.</p>
+    <div class="hero-meta">
+      <div class="pill">24 avril → 10 mai 2027</div>
+      <div class="pill">CICES</div>
+      <div class="pill">Dakar · Sénégal</div>
+    </div>
+    <a class="btn" href="#contact">Réserver un stand</a>
+  </div>
+</section>
+
+<section id="salon" class="about">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">L'événement</div>
+   <h2>Une vitrine pour les talents et les marques.</h2>
+   <p class="lead">DAKARDEKO rassemble pendant 17 jours créateurs, artisans, designers, architectes, décorateurs, fabricants, distributeurs, institutions, investisseurs et grand public autour de l'univers de l'habitat et de la création.</p>
+  </div>
+  <div class="grid">
+   <div class="card"><div class="icon">✦</div><h3>Valoriser</h3><p>Mettre en lumière les savoir-faire sénégalais, africains et internationaux.</p></div>
+   <div class="card"><div class="icon">↗</div><h3>Développer</h3><p>Créer des opportunités commerciales et de nouveaux réseaux de distribution.</p></div>
+   <div class="card"><div class="icon">◇</div><h3>Innover</h3><p>Donner une place centrale aux designers, prototypes et nouvelles créations.</p></div>
+   <div class="card"><div class="icon">◎</div><h3>Connecter</h3><p>Favoriser les rencontres B2B, B2C et les partenariats entre créateurs et producteurs.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="univers" class="universes">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Les 5 univers</div>
+   <h2>Tout l'univers de la décoration réuni.</h2>
+  </div>
+  <div class="grid">
+   <div class="card"><div class="eyebrow">01</div><h3>DECO DESIGN</h3><p>Design contemporain, objets d'art, prototypes, créations nouvelles, ateliers et rencontres avec les designers.</p></div>
+   <div class="card"><div class="eyebrow">02</div><h3>DECO HABITAT</h3><p>Revêtements, peinture décorative, parquet, menuiserie, fenêtres, stores, quincaillerie et solutions d'aménagement.</p></div>
+   <div class="card"><div class="eyebrow">03</div><h3>DECO MAISON</h3><p>Textile, luminaires, mobilier d'appoint, arts de la table, objets décoratifs, senteurs et bien-être.</p></div>
+   <div class="card"><div class="eyebrow">04</div><h3>DECO ARTISANAT</h3><p>Vannerie, poterie, tissage, maroquinerie, sculpture sur bois, ferronnerie d'art, bijoux et objets faits main.</p></div>
+   <div class="card"><div class="eyebrow">05</div><h3>DECO JARDIN</h3><p>Paysagisme, plantes, mobilier extérieur, éclairage, fontaines, jardinières et accessoires de jardin.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark-section">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">DAKARDEKO en chiffres</div>
+   <h2>17 jours pour créer des rencontres et des affaires.</h2>
+   <p class="lead">Un format conçu pour combiner exposition, vente, découverte, animation, networking et visibilité des marques.</p>
+  </div>
+  <div class="stats">
+   <div class="stat"><strong>14</strong><span>jours de salon</span></div>
+   <div class="stat"><strong>5</strong><span>univers thématiques</span></div>
+   <div class="stat"><strong>B2B</strong><span>rencontres professionnelles</span></div>
+   <div class="stat"><strong>B2C</strong><span>grand public</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="programme" class="about">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Programme indicatif</div>
+   <h2>17 jours d'expérience DAKARDEKO.</h2>
+   <p class="lead">Le programme définitif pourra être adapté selon les partenaires, exposants et autorités associés à l'événement.</p>
+  </div>
+  <div class="timeline">
+   <div class="day"><strong>24–25 AVR.</strong><h3>Week-end d'ouverture</h3><p>Inauguration le samedi 24, visite officielle, presse et premières ventes.</p></div>
+   <div class="day"><strong>26–29 AVR.</strong><h3>Business Days</h3><p>Rencontres B2B, architectes, promoteurs, hôteliers, distributeurs et investisseurs.</p></div>
+   <div class="day"><strong>30 AVR.–02 MAI</strong><h3>Week-end Décoration</h3><p>Grand public, ventes, démonstrations, ateliers et animations.</p></div>
+   <div class="day"><strong>03–05 MAI</strong><h3>Design & Création</h3><p>Designers, artisans, prototypes, masterclass et échanges professionnels.</p></div>
+   <div class="day"><strong>06–09 MAI</strong><h3>Spécial Tabaski</h3><p>Préparez votre maison pour la fête : grandes journées déco, animations et concours.</p></div>
+   <div class="day"><strong>10 MAI</strong><h3>Clôture</h3><p>Remise des distinctions, bilan, remerciements et cérémonie de clôture.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="exposants">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Exposer</div>
+   <h2>Votre marque au cœur de DAKARDEKO.</h2>
+   <p class="lead">Les exposants sont sélectionnés selon la qualité, l'originalité et la cohérence de leur offre avec l'univers du salon.</p>
+  </div>
+  <div class="grid">
+   <div class="card"><h3>Fabricants</h3><p>Mobilier, luminaires, matériaux, décoration et équipements.</p></div>
+   <div class="card"><h3>Créateurs</h3><p>Designers, artistes, artisans d'art et jeunes talents.</p></div>
+   <div class="card"><h3>Professionnels</h3><p>Architectes, décorateurs, paysagistes, promoteurs et hôteliers.</p></div>
+   <div class="card"><h3>Distributeurs</h3><p>Showrooms, importateurs, revendeurs et enseignes spécialisées.</p></div>
+  </div>
+  <div class="stand-cta">
+   <div><h3>Stands de 15 m² à plus de 50 m²</h3><p>104 stands, à partir de 877 500 F HTVA, équipés et prêts à accueillir vos collections.</p></div>
+   <a class="btn" href="stands.html">Voir les stands et les tarifs</a>
+  </div>
+ </div>
+</section>
+
+<section id="sponsors" class="about">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Partenariat</div>
+   <h2>Associez votre marque à DAKARDEKO.</h2>
+   <p class="lead">Des formules de visibilité sont proposées aux entreprises souhaitant soutenir la création, l'entrepreneuriat et le développement de l'écosystème décoration et habitat.</p>
+  </div>
+  <div class="sponsor">
+   <div class="card"><div class="eyebrow">Simple</div><h3>Partenaire</h3><div class="price">Sur demande</div><ul><li>Visibilité sur supports de communication</li><li>Invitations partenaires</li><li>Présence sur le salon</li><li>Animation de marque selon dispositif</li></ul><a class="btn" href="#contact">Demander l'offre</a></div>
+   <div class="card"><div class="eyebrow">Privilège</div><h3>Partenaire Privilège</h3><div class="price">Sur demande</div><ul><li>Visibilité renforcée</li><li>Branding digital et événementiel</li><li>Totems / supports de visibilité</li><li>Invitations VIP et clients</li></ul><a class="btn" href="#contact">Demander l'offre</a></div>
+   <div class="card"><div class="eyebrow">Major</div><h3>Partenaire Major</h3><div class="price">Sur demande</div><ul><li>Visibilité premium</li><li>Présence média renforcée</li><li>Branding majeur du site</li><li>Prise de parole et activation de marque</li></ul><a class="btn" href="#contact">Demander l'offre</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="container">
+  <div class="section-head" style="margin:0 auto">
+   <div class="eyebrow">Participer à DAKARDEKO 2027</div>
+   <h2>Réservez votre espace ou demandez le dossier partenariat.</h2>
+   <p>Du 24 avril au 10 mai 2027, CICES, Dakar.<br><strong>📧 janneh.eclaktik@gmail.com &nbsp; | &nbsp; 📞 +221 77 407 55 93</strong></p>
+  </div>
+  <form action="https://formspree.io/f/mnpnbbqq" method="POST" onsubmit="sendForm(event)">
+   <input type="hidden" name="_subject" id="subject" value="Nouvelle demande DAKARDEKO 2027">
+   <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+   <input id="name" name="nom" required placeholder="Nom / Entreprise" aria-label="Nom ou entreprise">
+   <input id="email" name="email" type="email" required placeholder="E-mail" aria-label="E-mail">
+   <input id="phone" name="telephone" type="tel" class="full" placeholder="Téléphone (facultatif)" aria-label="Téléphone">
+   <select id="type" name="demande" class="full" aria-label="Type de demande">
+    <option value="">Je souhaite...</option>
+    <option>Réserver un stand</option>
+    <option>Devenir sponsor</option>
+    <option>Devenir partenaire média</option>
+    <option>Proposer une animation</option>
+    <option>Obtenir le dossier complet</option>
+   </select>
+   <textarea id="message" name="message" placeholder="Votre message" aria-label="Votre message"></textarea>
+   <button class="btn full" type="submit" id="sendBtn">Envoyer ma demande</button>
+  </form>
+  <p id="formMsg" role="status" aria-live="polite" style="margin-top:15px"></p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-grid">
+  <div><h3>DAKARDEKO 2027</h3><p>Salon International de la Décoration, du Design et de l'Ameublement de Dakar.</p><p class="small" style="margin-top:12px">24 avril – 10 mai 2027 · CICES · Dakar, Sénégal</p></div>
+  <div><h3>Navigation</h3><p><a href="#salon">Le Salon</a></p><p><a href="#univers">Univers</a></p><p><a href="#programme">Programme</a></p><p><a href="#sponsors">Sponsors</a></p></div>
+  <div><h3>Organisateur</h3><p>JANNEH ECLAKTIK</p><p class="small">NINEA : 004175396 2V1</p><p class="small">RCCM : SN DKR 2010 A 2985</p><p class="small" style="margin-top:10px">Dakar, Sénégal</p></div>
+ </div>
+</footer>
+
+<script>
+async function sendForm(e){
+ e.preventDefault();
+ const form=e.target, msg=document.getElementById('formMsg'), btn=document.getElementById('sendBtn');
+ const type=document.getElementById('type').value||'Demande générale';
+ document.getElementById('subject').value='DAKARDEKO 2027 - '+type+' - '+document.getElementById('name').value;
+ btn.disabled=true; btn.textContent='Envoi en cours...';
+ try{
+  const res=await fetch(form.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)});
+  if(!res.ok) throw new Error(res.status);
+  form.reset();
+  msg.textContent='Merci ! Votre demande a bien été envoyée. Nous vous répondrons rapidement.';
+ }catch(err){
+  msg.textContent="L'envoi n'a pas fonctionné. Écrivez-nous directement à janneh.eclaktik@gmail.com ou au +221 77 407 55 93.";
+ }
+ btn.disabled=false; btn.textContent='Envoyer ma demande';
+}
+</script>
+</body>
+</html>
